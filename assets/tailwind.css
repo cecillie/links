@@ -7,3 +7,10 @@
  * You can add your custom Tailwind CSS styles here,
  * then run `composer css:build` to compile.
  */
+
+/* image links: fill the button width, with a limited height (cropped, centered) */
+@layer components {
+  .button-media img {
+    @apply w-full h-auto aspect-video object-cover rounded-md;
+  }
+}
