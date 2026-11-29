@@ -6,7 +6,7 @@ blocks:
         url: https://shop.cecillie.fr/page/yokai
         image: images/yokai.png
       - title: Dossier de presse du livre Yōkai Yōkai
-        url: https://bit.ly/yokaicecile
+        url: https://drive.google.com/drive/folders/1pnatlDPY_NZWAE2AxegMI87sNLb1KwWV
         fallback: images/yokai-presse.jpeg
       - title: Boutique en ligne shop.cecillie.fr
         url: https://shop.cecillie.fr
