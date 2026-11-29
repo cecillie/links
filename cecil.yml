@@ -31,12 +31,13 @@ pages:
     xsl/atom:
       published: false
 # PWA
-manifest:
-  background_color: "#A6A8AA"
-  theme_color: "#A6A8AA"
-  theme_color_dark: "#303133"
-serviceworker:
-  enabled: false
+pwa:
+  manifest:
+    background_color: "#A6A8AA"
+    theme_color: "#A6A8AA"
+    theme_color_dark: "#303133"
+  serviceworker:
+    enabled: false
 # languages
 language: fr
 languages:
