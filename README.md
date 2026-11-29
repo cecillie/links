@@ -18,7 +18,7 @@ composer build   # génération dans _site/ (php cecil.phar build)
 - Configuration du site et réseaux sociaux : [`cecil.yml`](cecil.yml)
 - Liste des liens : `items` du bloc `links` dans [`pages/index.md`](pages/index.md)
 - Avatar : [`assets/avatar.png`](assets/avatar.png)
-- Thème CSS : [`assets/tailwind.css`](assets/tailwind.css), puis `composer css:build`
+- Thème CSS : [`assets/tailwind.css`](assets/tailwind.css), puis `composer css:build` ; committer le fichier généré `assets/styles.css` (le déploiement ne compile pas le CSS)
 
 ## Déploiement
 
