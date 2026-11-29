@@ -4,3 +4,5 @@ _site/
 vendor/
 themes/
 cecil.phar
+cecil.phar.sha1
+composer-cache/
