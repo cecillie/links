@@ -46,7 +46,6 @@ languages:
 # themes
 theme:
   - links
-  - fontawesome
   - pwa
   - redirects
   - headers
