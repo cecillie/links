@@ -16,7 +16,7 @@ blocks:
         fallback: images/studio.png
       - title: Instagram
         url: https://www.instagram.com/cecile.ricordeau
-        #icon: brands:instagram
-        fallback: images/instagram.png
+        icon: brands:instagram
+        #fallback: images/instagram.png
   - name: social # social accounts
 ---
