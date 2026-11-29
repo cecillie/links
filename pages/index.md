@@ -2,20 +2,22 @@
 blocks:
   - name: links # page links
     items:
-      - title: Ma boutique Etsy
-        url: https://www.etsy.com/fr/shop/CecillieArt
-        #icon: brands:etsy
-        fallback: images/etsy.jpeg
-      - title: Toute ma collection sur shop.cecillie.fr
-        url: https://shop.cecillie.fr/
+      - title: Mon livre Yōkai Yōkai Yōkai EN PRÉCO !
+        url: https://shop.cecillie.fr/page/yokai
+        image: images/yokai.png
+      - title: Dossier de presse du livre Yōkai Yōkai
+        url: https://bit.ly/yokaicecile
+        fallback: images/yokai-presse.jpeg
+      - title: Boutique en ligne shop.cecillie.fr
+        url: https://shop.cecillie.fr
         #icon: solid:store
         fallback: images/shop.jpeg
       - title: Art direction, UX & UI design
-        url: https://www.linkedin.com/in/cecile-ricordeau/
+        url: https://www.linkedin.com/in/cecile-ricordeau
         #icon: brands:linkedin
         fallback: images/studio.png
       - title: Instagram
-        url: https://www.instagram.com/cecile.ricordeau
+        url: https://instagram.com/cecile.ricordeau
         icon: brands:instagram
         fallback: images/instagram.png
   - name: social # social accounts
