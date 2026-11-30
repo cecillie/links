@@ -1,6 +1,6 @@
 ---
 blocks:
-  - name: links # page links
+  - type: links # page links
     items:
       - title: Mon livre Yōkai Yōkai Yōkai EN PRÉCO !
         url: https://shop.cecillie.fr/page/yokai
@@ -20,5 +20,5 @@ blocks:
         url: https://instagram.com/cecile.ricordeau
         icon: brands:instagram
         fallback: images/instagram.png
-  - name: social # social accounts
+  - type: social # social accounts
 ---
