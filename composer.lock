@@ -239,16 +239,16 @@
         },
         {
             "name": "cecil/theme-links",
-            "version": "4.0.0",
+            "version": "4.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Cecilapp/theme-links.git",
-                "reference": "666686d462a080333dd0ea2a29568dd9d3315816"
+                "reference": "57e4d86372d0ee79fb7b9507782ca2be6a0e5316"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Cecilapp/theme-links/zipball/666686d462a080333dd0ea2a29568dd9d3315816",
-                "reference": "666686d462a080333dd0ea2a29568dd9d3315816",
+                "url": "https://api.github.com/repos/Cecilapp/theme-links/zipball/57e4d86372d0ee79fb7b9507782ca2be6a0e5316",
+                "reference": "57e4d86372d0ee79fb7b9507782ca2be6a0e5316",
                 "shasum": ""
             },
             "require": {
@@ -275,7 +275,7 @@
             ],
             "support": {
                 "issues": "https://github.com/Cecilapp/theme-links/issues",
-                "source": "https://github.com/Cecilapp/theme-links/tree/4.0.0"
+                "source": "https://github.com/Cecilapp/theme-links/tree/4.1.0"
             },
             "funding": [
                 {
@@ -287,8 +287,8 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-11-30T10:18:34+00:00",
-            "published-time": "2026-11-30T10:19:41+00:00"
+            "time": "2026-11-30T11:39:12+00:00",
+            "published-time": "2026-11-30T11:40:21+00:00"
         },
         {
             "name": "cecil/theme-pwa",
