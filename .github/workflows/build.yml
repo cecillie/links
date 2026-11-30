@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  CECIL_VERSION: 9.31.1 # Cecil version used to build the site
+  CECIL_VERSION: 9.33.0 # Cecil version used to build the site
 
 jobs:
   build:
