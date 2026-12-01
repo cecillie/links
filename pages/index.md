@@ -21,4 +21,6 @@ blocks:
         icon: brands:instagram
         fallback_image: images/instagram.png
   - type: social # social accounts
+title: Liens
+description: 'Cécile Ricordeau, illustratrice française : boutique, Etsy, direction artistique, UX & UI design.'
 ---
