@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "2b4455636e7554d1f0fe4d6f81bc18e8",
+    "content-hash": "084f5337078a5e6dca69cf6314479b9b",
     "packages": [
         {
             "name": "aligny/tailwind-builder",
@@ -239,16 +239,16 @@
         },
         {
             "name": "cecil/theme-links",
-            "version": "4.1.0",
+            "version": "5.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Cecilapp/theme-links.git",
-                "reference": "57e4d86372d0ee79fb7b9507782ca2be6a0e5316"
+                "reference": "18475c02eeea30aeb80672132b72f1e549ee7400"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Cecilapp/theme-links/zipball/57e4d86372d0ee79fb7b9507782ca2be6a0e5316",
-                "reference": "57e4d86372d0ee79fb7b9507782ca2be6a0e5316",
+                "url": "https://api.github.com/repos/Cecilapp/theme-links/zipball/18475c02eeea30aeb80672132b72f1e549ee7400",
+                "reference": "18475c02eeea30aeb80672132b72f1e549ee7400",
                 "shasum": ""
             },
             "require": {
@@ -275,7 +275,7 @@
             ],
             "support": {
                 "issues": "https://github.com/Cecilapp/theme-links/issues",
-                "source": "https://github.com/Cecilapp/theme-links/tree/4.1.0"
+                "source": "https://github.com/Cecilapp/theme-links/tree/5.0.0"
             },
             "funding": [
                 {
@@ -287,8 +287,8 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-11-30T11:39:12+00:00",
-            "published-time": "2026-11-30T11:40:21+00:00"
+            "time": "2026-12-02T23:05:19+00:00",
+            "published-time": "2026-12-02T23:05:29+00:00"
         },
         {
             "name": "cecil/theme-pwa",
