@@ -4,22 +4,30 @@ blocks:
     items:
       - title: Mon livre Yōkai Yōkai Yōkai EN PRÉCO !
         url: https://shop.cecillie.fr/page/yokai
-        image: images/yokai.png
+        thumbnail:
+          type: image
+          value: images/yokai.png
+        display: featured
       - title: Dossier de presse du livre Yōkai Yōkai
         url: https://drive.google.com/drive/folders/1pnatlDPY_NZWAE2AxegMI87sNLb1KwWV
-        fallback_image: images/yokai-presse.jpeg
+        thumbnail:
+          type: image
+          value: images/yokai-presse.jpeg
       - title: Boutique en ligne shop.cecillie.fr
         url: https://shop.cecillie.fr
-        #icon: solid:store
-        fallback_image: images/shop.jpeg
+        thumbnail:
+          type: auto # ou icon, avec value: solid:store
+          value: images/shop.jpeg
       - title: Art direction, UX & UI design
         url: https://www.linkedin.com/in/cecile-ricordeau
-        #icon: brands:linkedin
-        fallback_image: images/studio.png
+        thumbnail:
+          type: auto # ou icon, avec value: brands:linkedin
+          value: images/studio.png
       - title: Instagram
         url: https://instagram.com/cecile.ricordeau
-        icon: brands:instagram
-        fallback_image: images/instagram.png
+        thumbnail:
+          type: icon
+          value: brands:instagram
   - type: social # social accounts
 title: Liens
 description: 'Cécile Ricordeau, illustratrice française : boutique, Etsy, direction artistique, UX & UI design.'

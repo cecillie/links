@@ -8,9 +8,9 @@
  * then run `composer css:build` to compile.
  */
 
-/* image links: limited height (cropped, centered) */
+/* featured links: limited height (cropped, centered) */
 @layer components {
-  .button-media img {
+  .button-featured .button-thumbnail img {
     @apply aspect-video object-cover;
   }
 }
