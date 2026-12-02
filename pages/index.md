@@ -1,4 +1,6 @@
 ---
+title: Liens
+description: 'Cécile Ricordeau, illustratrice française : boutique, Etsy, direction artistique, UX & UI design.'
 blocks:
   - type: links # page links
     items:
@@ -29,6 +31,4 @@ blocks:
           type: icon
           value: brands:instagram
   - type: social # social accounts
-title: Liens
-description: 'Cécile Ricordeau, illustratrice française : boutique, Etsy, direction artistique, UX & UI design.'
 ---
