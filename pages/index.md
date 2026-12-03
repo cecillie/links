@@ -19,6 +19,6 @@ blocks:
         media: images/studio.png # ou icon: brands:linkedin
       - title: Instagram
         url: https://instagram.com/cecile.ricordeau
-        icon: brands:instagram
+        media: images/instagram.png
   - type: social # social accounts
 ---
