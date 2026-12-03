@@ -6,29 +6,19 @@ blocks:
     items:
       - title: Mon livre Yōkai Yōkai Yōkai EN PRÉCO !
         url: https://shop.cecillie.fr/page/yokai
-        thumbnail:
-          type: image
-          value: images/yokai.png
+        media: images/yokai.png
         display: featured
       - title: Dossier de presse du livre Yōkai Yōkai
         url: https://drive.google.com/drive/folders/1pnatlDPY_NZWAE2AxegMI87sNLb1KwWV
-        thumbnail:
-          type: image
-          value: images/yokai-presse.jpeg
+        media: images/yokai-presse.jpeg
       - title: Boutique en ligne shop.cecillie.fr
         url: https://shop.cecillie.fr
-        thumbnail:
-          type: auto # ou icon, avec value: solid:store
-          value: images/shop.jpeg
+        media: images/shop.jpeg # ou icon: solid:store
       - title: Art direction, UX & UI design
         url: https://www.linkedin.com/in/cecile-ricordeau
-        thumbnail:
-          type: auto # ou icon, avec value: brands:linkedin
-          value: images/studio.png
+        media: images/studio.png # ou icon: brands:linkedin
       - title: Instagram
         url: https://instagram.com/cecile.ricordeau
-        thumbnail:
-          type: icon
-          value: brands:instagram
+        icon: brands:instagram
   - type: social # social accounts
 ---
