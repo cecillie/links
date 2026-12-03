@@ -13,7 +13,7 @@
   ],
   "require": {
     "php": ">=8.3",
-    "cecil/theme-links": "^5.0",
+    "cecil/theme-links": "^6.0",
     "cecil/theme-pwa": "^3.0",
     "cecil/theme-redirects": "^2.1",
     "cecil/theme-headers": "^2.1"
