@@ -1,0 +1,6 @@
+mode: writing
+writing:
+  sections:
+    - /
+  pages:
+    create: false
